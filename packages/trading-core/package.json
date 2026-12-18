@@ -1,0 +1,17 @@
+{
+  "name": "@tommy/trading-core",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./storage/live": "./storage/live.ts",
+    "./engine/machines": "./engine/machines.ts",
+    "./engine/policy": "./engine/policy.ts",
+    "./execution/dispatch": "./execution/dispatch.ts",
+    "./execution/reconcile": "./execution/reconcile.ts",
+    "./storage/ledger": "./storage/ledger.ts"
+  },
+  "dependencies": {
+    "xstate": "5.28.0"
+  }
+}

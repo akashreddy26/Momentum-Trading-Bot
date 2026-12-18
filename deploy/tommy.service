@@ -1,0 +1,25 @@
+[Unit]
+Description=Tommy Zerodha operator console
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=tommy
+Group=tommy
+WorkingDirectory=/opt/tommy/apps/web
+ExecStart=/usr/local/bin/node main.ts /etc/tommy/config.json
+StateDirectory=tommy
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=3min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictAddressFamilies=AF_UNIX AF_INET
+
+[Install]
+WantedBy=multi-user.target

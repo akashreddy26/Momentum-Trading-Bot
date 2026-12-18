@@ -1,0 +1,19 @@
+{
+  "name": "@tommy/web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "dependencies": {
+    "@tommy/contracts": "1.0.0",
+    "@tommy/trading-core": "1.0.0",
+    "@tommy/dev-source": "1.0.0",
+    "@tommy/index-engine": "1.0.0",
+    "@tommy/kite": "1.0.0",
+    "@tommy/options": "1.0.0",
+    "rxjs": "7.8.2",
+    "xstate": "5.28.0"
+  }
+}

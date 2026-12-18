@@ -1,0 +1,14 @@
+{
+  "name": "@tommy/index-engine",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./reversal": "./reversal.ts",
+    "./signals": "./signals.ts"
+  },
+  "dependencies": {
+    "@tommy/contracts": "1.0.0",
+    "rxjs": "7.8.2"
+  }
+}

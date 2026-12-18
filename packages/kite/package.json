@@ -1,0 +1,21 @@
+{
+  "name": "@tommy/kite",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./live": "./live.ts",
+    "./inventory": "./inventory.ts",
+    "./login": "./login.ts",
+    "./source": "./source.ts",
+    "./stream": "./stream.ts",
+    "./data": "./data.ts",
+    "./orders": "./orders.ts",
+    "./session": "./session.ts"
+  },
+  "dependencies": {
+    "@tommy/contracts": "1.0.0",
+    "rxjs": "7.8.2",
+    "kiteconnect": "5.3.0"
+  }
+}

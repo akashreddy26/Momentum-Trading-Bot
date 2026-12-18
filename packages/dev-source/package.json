@@ -1,0 +1,14 @@
+{
+  "name": "@tommy/dev-source",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./csv": "./csv.ts",
+    "./client": "./client.ts"
+  },
+  "dependencies": {
+    "@tommy/contracts": "1.0.0",
+    "rxjs": "7.8.2"
+  }
+}

@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tommy | Session console</title>
+  <link rel="stylesheet" href="/console.css">
+  <script type="module" src="/client.js"></script>
+</head>
+<body>
+  <main>
+    <header><h1>Tommy</h1><span id="environment">Disconnected</span></header>
+    <form id="connect">
+      <label for="key">Operator token</label>
+      <div><input type="password" id="key" autocomplete="off" required><button>Connect</button></div>
+    </form>
+    <section id="session" hidden>
+      <h2>Session</h2>
+      <dl>
+        <dt>State</dt><dd id="state"></dd>
+        <dt>Broker orders</dt><dd id="orders"></dd>
+        <dt>Underlying</dt><dd id="index"></dd>
+        <dt>Market data</dt><dd id="source"></dd>
+        <dt>Session capital</dt><dd id="capital"></dd>
+        <dt>Loss limit</dt><dd id="loss"></dd>
+        <dt>Market events</dt><dd id="events"></dd>
+        <dt>Order intents</dt><dd id="intents"></dd>
+      </dl>
+      <dl id="live" hidden>
+        <dt>Kite account</dt><dd id="account"></dd>
+        <dt>Index feed</dt><dd id="feed"></dd>
+        <dt>Session net P&amp;L</dt><dd id="net"></dd>
+        <dt>Last verified open units</dt><dd id="quantity"></dd>
+        <dt>Unresolved orders</dt><dd id="references"></dd>
+        <dt>Stop reason</dt><dd id="halt"></dd>
+      </dl>
+      <button type="button" id="start" disabled>Start trading</button>
+      <button type="button" id="stop" disabled>Stop trading</button>
+      <p id="message" role="status"></p>
+      <h3>Recent updates</h3>
+      <ol id="updates"></ol>
+    </section>
+    <p id="error" role="alert"></p>
+  </main>
+</body>
+</html>

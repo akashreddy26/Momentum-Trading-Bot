@@ -1,0 +1,38 @@
+{
+  "mode": "dev",
+  "index": "NIFTY",
+  "indexToken": 256265,
+  "policy": {
+    "version": 1,
+    "maxCapitalINR": "25000.00",
+    "maxSessionLossINR": "500.00",
+    "ackTimeoutMs": 5000,
+    "entryTimeoutMs": 20000,
+    "maxHoldMs": 480000,
+    "profitTargetBps": 400,
+    "hardStopBps": 200,
+    "targetConfirmMs": 3000
+  },
+  "live": {
+    "tradingDate": "",
+    "registeredIPv4": "",
+    "entryCutoffIST": "14:55",
+    "flattenIST": "15:05",
+    "brokerDeadlineIST": "15:25",
+    "lotsPerEntry": 1,
+    "maxPendingINR": "10000.00",
+    "maxSpreadBps": 50,
+    "confirmMs": 1000,
+    "maxSignalAgeMs": 10000,
+    "cooldownMs": 60000,
+    "exitCostReserveINR": "60.00"
+  },
+  "env": {
+    "TOMMY_PORT": "4173",
+    "TOMMY_OPERATOR_TOKEN": "",
+    "TOMMY_STATE_DIR": "",
+    "KITE_API_KEY": "",
+    "KITE_API_SECRET": "",
+    "KITE_USER_ID": ""
+  }
+}

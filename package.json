@@ -1,0 +1,28 @@
+{
+  "name": "tommy-workspace",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "start": "npm run start --workspace=@tommy/web --",
+    "kite:login": "node apps/web/kite-cli.ts login",
+    "kite:preflight": "node apps/web/preflight.ts",
+    "typecheck": "tsc --noEmit",
+    "test:state": "node --test test/state-matrix.test.ts",
+    "test:recovery": "node --test test/recovery.test.ts",
+    "test": "node --test test/*.test.ts",
+    "dev:source": "node apps/dev-server/main.ts",
+    "kite:feed": "node apps/web/kite-cli.ts feed"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3",
+    "rxjs": "7.8.2"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
